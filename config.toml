@@ -16,6 +16,8 @@ theme = 'barks'
     background_color = "#fcfbf9"
     text_color = "#333333"
     link_color = "#3d7b85"
+ 
+  mainSections = []
 
 [menu]
   [[menu.main]]

@@ -1,7 +1,9 @@
 
 ---
 title: "Chiara Riegger"
-
+cascade:
+ _build:
+  list: never
 ---
 
 # Welcome!
