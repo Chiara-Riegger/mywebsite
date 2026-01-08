@@ -3,6 +3,10 @@ title: "Teaching"
 
 ---
 
+I really enjoy teaching and sharing my passion for (historical) linguistics with students. I hold the Deutsch als Fremdsprache (German as a Foreign Language) certicifation and am currently developing my university-level teaching skills through the Baden-Württemberg Zertifikat für Hochschuldidaktik (Baden-Württemberg certificate for university didactics). In 2025, I was honored to receive the **Department of Linguistics Teaching Prize**. 
+
+
+
 ## Lecturer
 
 - Summer 2025: **Structure and History of English II**
