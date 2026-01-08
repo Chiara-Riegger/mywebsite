@@ -19,10 +19,10 @@ You can download my full CV [here](/mywebsite/files/CV_Riegger.pdf) .
 
 - **2018-2021: B.A. in Linguistics** *(with distinction)*   
   University of Konstanz 
-	- Thesis title: On Old English diphthongs
+	- Thesis title: On Old English Diphthongs
 	- Supervisors: [Prof. Dr. George Walkden](http://walkden.space) & [Dr. Fernanda Barrientos](https://www.fernandabarrientos.cl)
 
-## Further Eductation
+## Further Education
 
 - **2021- 2024: German as a Foreign Language Qualification 'Deutsch als Fremdsprache' (DaF)**  
   University of Konstanz 
