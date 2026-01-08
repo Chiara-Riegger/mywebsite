@@ -24,6 +24,5 @@ You can download my full CV [here](/mywebsite/files/CV_Riegger.pdf) .
 
 ## Further Education
 
-- **2021- 2024: German as a Foreign Language Qualification 'Deutsch als Fremdsprache' (DaF)**  
-  University of Konstanz 
+- **2021- 2024: German as a Foreign Language Qualification 'Deutsch als Fremdsprache' (DaF)** University of Konstanz 
 	- Qualification to teach German as a foreign language to adult learners 
