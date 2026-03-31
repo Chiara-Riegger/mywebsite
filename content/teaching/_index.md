@@ -3,7 +3,9 @@ title: "Teaching"
 
 ---
 
-I really enjoy teaching and sharing my passion for (historical) linguistics with students. I am currently developing my university-level teaching skills through the Baden-Württemberg Zertifikat für Hochschuldidaktik (Baden-Württemberg certificate for university didactics). In 2025, I was honored to receive the *Department of Linguistics Teaching Prize*. 
+I really enjoy teaching and sharing my passion for (historical) linguistics with students. I am currently developing my university-level teaching skills through the [Baden-Württemberg Zertifikat für Hochschuldidaktik](https://www.hdz-bawue.de/en/baden-wuerttemberg-certificate-for-teaching-and-learning-at-university-level/). 
+
+In 2025, I was honored to receive the **Department of Linguistics Teaching Prize**. 
 
 
 

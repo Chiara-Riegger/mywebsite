@@ -5,12 +5,12 @@ title: "Publications and Talks"
 
 ## Publications
 
-- **Riegger, Chiara**. 2026. Old Saxon Vowel Insertion. *Journal of Germanic Linguistics*.[Link; Open Access](https://doi.org/10.1017/s1470542726100154) 
+- **Riegger, Chiara**. 2026. Old Saxon Vowel Insertion. *Journal of Germanic Linguistics*. [Link  (Open Access)](https://doi.org/10.1017/s1470542726100154) 
 - **Riegger, Chiara**, Tina Bögel & George Walkden. 2024. The prosody of the verbal prefix ge-: historical and experimental evidence. *Proceedings of the Annual Conference of the International Speech Communication Association (Interspeech)*, 01-05. September, Kos, Greece. 2065-2069. [Link](https://www.isca-archive.org/interspeech_2024/riegger24_interspeech.html) 
 - Hartmann, Frederik & **Chiara Riegger**. 2022. The Burgundian language and its phylogeny: A cladistical investigation. *NOWELE* 75(1). 42-80. [Link](https://www.benjamins.com/catalog/nowele.00062.har)
 
 ## Conference Talks
-- Upcoming. **Chiara Riegger**. *The origin of the Old English 2Sg -st: Paleographic evidence from verb-pronoun sequences.* Paper to be presented at the 23rd International Conference on English Historical Linguistics (ICEHL-23), Milan.
+- June 2026. **Chiara Riegger**. *The origin of the Old English 2Sg -st: Paleographic evidence from verb-pronoun sequences.* Paper to be presented at the 23rd International Conference on English Historical Linguistics (ICEHL-23), Milan.
 - November 2025. **Chiara Riegger**, George Walkden & Tina Bögel. *Swabian null subjects at the syntax-phonology interface.* Paper presented at the 37th Comparative Germanic Syntax Workshop, Zürich.
 - October 2024. **Chiara Riegger**, Tina Bögel & George Walkden. *The prosody of the verbal prefix ge-: historical and experimental evidence*. Paper presented at Interspeech 2024, Kos.
 - April 2024. Tina Bögel, **Chiara Riegger** & George Walkden. *The prosody of the prefix ge- in (early) West Germanic*. Paper presented at the Forum for Germanic Language Studies, Cambridge.
