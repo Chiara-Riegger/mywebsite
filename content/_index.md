@@ -12,7 +12,7 @@ cascade:
 
 
 
-I'm a PhD student in the [SFB 1760 Silence, Noise & Signal in Language](https://www.ling.uni-konstanz.de/sfb1760/) ([Project B03](https://www.sfb1760.uni-konstanz.de/research-projects/project-group-b/b03-boegel-walkden-the-prosody-of-pronouns-prepositions-and-prefixes-in-west-germanic-languages/)) in the Department of Linguistics at the University of Konstanz.  
+I'm a PhD student in the [SFB 1760 Silence, Noise & Signal in Language](https://www.sfb1760.uni-konstanz.de) ([Project B03](https://www.sfb1760.uni-konstanz.de/research-projects/project-group-b/b03-boegel-walkden-the-prosody-of-pronouns-prepositions-and-prefixes-in-west-germanic-languages/)) in the Department of Linguistics at the University of Konstanz.  
 
 
 My main research interests include historical phonology, the prosody-syntax interface, and language change.
