@@ -10,6 +10,7 @@ You can download my full CV [here](/mywebsite/files/CV_Riegger.pdf) .
 
 - **April 2024 - present: Ph.D. in Linguistics**  
   University of Konstanz  
+	- Thesis Title: The prosodic realisation of pronouns in West Germanic: Paleographic and experimental evidence
 	- Supervisors: [Prof. Dr. George Walkden](http://walkden.space) & [Dr. Tina Bögel](https://ling.sprachwiss.uni-konstanz.de/pages/home/boegel/)  
 
 - **2021-2023: M.A. in General Linguistics** *(with distinction)*   
