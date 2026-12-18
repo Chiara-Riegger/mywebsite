@@ -1,10 +1,10 @@
 /* Profile image */
 .profile-image {
-  width: 250px;
+  width: 100px;
   height: auto;
   display: block;
   margin: 1em auto;
-  border-radius: 0; /* square corners */
+  border-radius: 0;
 }
 
 /* Navigation menu links */
@@ -70,5 +70,6 @@ nav a:hover {
   color: #3d7b85;             /* teal */
   width: 5em;                 /* aligns dates neatly */
 }
+
 
 

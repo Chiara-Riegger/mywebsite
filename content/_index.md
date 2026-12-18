@@ -2,7 +2,7 @@
 ---
 title: "Chiara Riegger"
 cascade:
- _build:
+ build:
   list: never
 ---
 

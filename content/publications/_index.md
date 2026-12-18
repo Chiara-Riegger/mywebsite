@@ -10,7 +10,9 @@ title: "Publications and Talks"
 - Hartmann, Frederik & **Chiara Riegger**. 2022. The Burgundian language and its phylogeny: A cladistical investigation. *NOWELE* 75(1). 42-80. [Link](https://www.benjamins.com/catalog/nowele.00062.har)
 
 ## Conference Talks
-- June 2026. **Chiara Riegger**. *The origin of the Old English 2Sg -st: Paleographic evidence from verb-pronoun sequences.* Paper to be presented at the 23rd International Conference on English Historical Linguistics (ICEHL-23), Milan.
+- March 2027. Nora Tschabrun, Tina Bögel, **Chiara Riegger** & George Walkden. *Noisy orthographic representation in Otfrid: Different representations of cliticization.* Paper to be presented at the workshop ‘Noise in Language Change’ at Formal Diachronic Semantics 10, Konstanz.
+- December 2026. **Chiara Riegger**, Nora Tschabrun, Tina Bögel & George Walkden. *Prosodic phrasing and scribal practice: Evidence from manuscript white space.* Paper presented at the Fifth AMC Symposium, Edinburgh.
+- June 2026. **Chiara Riegger**. *The origin of the Old English 2Sg -st: Paleographic evidence from verb-pronoun sequences.* Paper presented at the 23rd International Conference on English Historical Linguistics (ICEHL-23), Milan.
 - November 2025. **Chiara Riegger**, George Walkden & Tina Bögel. *Swabian null subjects at the syntax-phonology interface.* Paper presented at the 37th Comparative Germanic Syntax Workshop, Zürich.
 - October 2024. **Chiara Riegger**, Tina Bögel & George Walkden. *The prosody of the verbal prefix ge-: historical and experimental evidence*. Paper presented at Interspeech 2024, Kos.
 - April 2024. Tina Bögel, **Chiara Riegger** & George Walkden. *The prosody of the prefix ge- in (early) West Germanic*. Paper presented at the Forum for Germanic Language Studies, Cambridge.
@@ -20,14 +22,17 @@ title: "Publications and Talks"
 
 ## Conference Posters
 
+- April 2027. **Chiara Riegger**, Tina Bögel & George Walkden. *Compensatory Lengthening in Swabian and its implications for moraic theory*. Poster to be presentedat the he 24th Old-World Conference in Phonology, Lausanne.
 - July 2023. [Sigríður Björnsdóttir, Lisa Gotthard, **Chiara Riegger** & George Walkden](https://silpac.uni-mannheim.de/projects/h4/). *Raising out of control*. Poster presentedat the 23rd International Diachronic Generative Syntax Conference, Paris.
 
 ## Other Talks
 
-- October 2025. **Chiara Riegger**. *The prosody of silent pronouns: Evidence from Swabian*. Talk given at the Phonetics/Phonology Workshop, University of Edinburgh.
-- October 2025. **Chiara Riegger**. *The only thing that’s left is the manuscript: What editions can’t tell us*. Talk given at the Angus McIntosh Centre (AMC) Catchup Session, University of Edinburgh.
-- August 2025. **Chiara Riegger**. *The Sound of Silence: Prosodic reflexes of silent pronouns in Swabian*. Talk given at the DRV Summer School, University of Konstanz.
-- April 2024. **Chiara Riegger** & George Walkden. *Spuren von linguistischer Struktur in mittelalterlichen Handschriften*. Talk given at the Kolloquium Mittelalter/Frühe Neuzeit, University of Konstanz.
+- January 2027. **Chiara Riegger**, Tina Bögel & George Walkden. *Silence and Noise in Swabian pronominal realizations*. Talk to be given at the SFB-Colloquium, Konstanz.
+- October 2026. **Chiara Riegger**, Tina Bögel & George Walkden. *Swabian null subjects at the syntax-phonology interface*. Poster presented at the Silent Arguments: pro-drop and argument ellipsis in theory, acquisition and diachrony Workshop, Konstanz.
+- October 2025. **Chiara Riegger**. *The prosody of silent pronouns: Evidence from Swabian*. Talk given at the Phonetics/Phonology Workshop, Edinburgh.
+- October 2025. **Chiara Riegger**. *The only thing that’s left is the manuscript: What editions can’t tell us*. Talk given at the Angus McIntosh Centre (AMC) Catchup Session, Edinburgh.
+- August 2025. **Chiara Riegger**. *The Sound of Silence: Prosodic reflexes of silent pronouns in Swabian*. Talk given at the DRV Summer School, Konstanz.
+- April 2024. **Chiara Riegger** & George Walkden. *Spuren von linguistischer Struktur in mittelalterlichen Handschriften*. Talk given at the Kolloquium Mittelalter/Frühe Neuzeit, Konstanz.
 
 
 
