@@ -18,12 +18,15 @@ title: "Publications and Talks"
 - April 2024. Tina Bögel, **Chiara Riegger** & George Walkden. *The prosody of the prefix ge- in (early) West Germanic*. Paper presented at the Forum for Germanic Language Studies, Cambridge.
 - March 2024. **Chiara Riegger**. *Old Saxon Vowel Insertion*. Paper presented at the Konstanz Linguistics Conference, Konstanz.
 - December 2023. Tina Bögel, **Chiara Riegger** & George Walkden. *The prosody of the Old English prefix ge-*. Paper presented at the Sixth Edinburgh Symposium on Historical Phonology, Edinburgh.
-- September 2023. [Sigríður Björnsdóttir, Lisa Gotthard, **Chiara Riegger** & George Walkden](https://silpac.uni-mannheim.de/projects/h4/). *The rise of raising in Early ModernEnglish*. Paper presented at the 26th International Conference on Historical Linguistics (ICHL), Heidelberg. 
+- September 2023. [Sigríður Björnsdóttir, Lisa Gotthard, **Chiara Riegger** & George Walkden](https://silpac.uni-mannheim.de/projects/h4/). *The rise of raising in Early Modern
+English*. Paper presented at the 26th International Conference on Historical Linguistics (ICHL), Heidelberg. 
 
 ## Conference Posters
 
-- April 2027. **Chiara Riegger**, Tina Bögel & George Walkden. *Compensatory Lengthening in Swabian and its implications for moraic theory*. Poster to be presentedat the he 24th Old-World Conference in Phonology, Lausanne.
-- July 2023. [Sigríður Björnsdóttir, Lisa Gotthard, **Chiara Riegger** & George Walkden](https://silpac.uni-mannheim.de/projects/h4/). *Raising out of control*. Poster presentedat the 23rd International Diachronic Generative Syntax Conference, Paris.
+- April 2027. **Chiara Riegger**, Tina Bögel & George Walkden. *Compensatory Lengthening in Swabian and its implications for moraic theory*. Poster to be presented
+at the 24th Old-World Conference in Phonology (OCP), Lausanne.
+- July 2023. [Sigríður Björnsdóttir, Lisa Gotthard, **Chiara Riegger** & George Walkden](https://silpac.uni-mannheim.de/projects/h4/). *Raising out of control*. Poster presented
+at the 23rd International Diachronic Generative Syntax Conference, Paris.
 
 ## Other Talks
 

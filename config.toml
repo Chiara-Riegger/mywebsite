@@ -5,7 +5,7 @@ theme = 'barks'
 
 [params]
   [params.head]
-    custom_css = "/css/custom.css"
+    custom_css = "/mywebsite/css/custom.css"
 
   [params.typography]
     title_font = "Bree Serif"

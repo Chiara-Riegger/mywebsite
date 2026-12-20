@@ -6,7 +6,7 @@ cascade:
   list: never
 ---
 
-# Welcome!
+# Welcome to my corner of the internet!
 
 <img src="/mywebsite/images/profile.jpg" alt="Profile picture" class="profile-image" />
 

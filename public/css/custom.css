@@ -1,10 +1,10 @@
 /* Profile image */
-.profile-image {
-  width: 100px;
-  height: auto;
-  display: block;
-  margin: 1em auto;
-  border-radius: 0;
+article img.profile-image {
+    width: 250px;
+    height: auto;
+    max-width: 250px;
+    display: block;
+    margin: 1em auto;
 }
 
 /* Navigation menu links */
